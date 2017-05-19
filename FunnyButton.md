@@ -1,4 +1,4 @@
-### FunnyButton methods :
+### Available methods :
 
 <ul>
 
@@ -20,7 +20,7 @@
 
 </ul>
 
-### FunnyButton attributes :
+### Available attributes :
 
 <ul>
 
