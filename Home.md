@@ -2,7 +2,7 @@ Welcome to the Fun wiki!
 
 ### How to work with ?
 
-first of all create a XML layout with root element of <Funny> tag :
+first of all create a XML layout with root element of Funny tag :
 
 ```xml
 <com.phelat.fun.Layouts.Funny 
